@@ -1,0 +1,22 @@
+# Core ML / Deep Learning
+torch>=2.0.0
+transformers>=4.35.0
+peft>=0.7.0
+accelerate>=0.24.0
+
+# Dataset handling
+datasets>=2.14.0
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Evaluation
+nltk>=3.8.0
+rouge-score>=0.1.2
+scikit-learn>=1.2.0
+
+# UI / Deployment
+gradio>=4.0.0
+
+# Utilities
+tqdm>=4.64.0
+regex>=2023.0.0
